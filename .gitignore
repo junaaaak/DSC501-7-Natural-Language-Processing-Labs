@@ -1,0 +1,24 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Datasets and generated artifacts (not tracked; see README)
+*.csv
+*.pkl
+*.pickle
+data/
+
+# Personal files
+*Resume*.pdf
+*resume*.pdf
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
